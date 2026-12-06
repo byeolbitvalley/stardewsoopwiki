@@ -37,7 +37,5 @@ ol li,ul li{margin:4px 0}
 details{background:#1f1a48;border:2px solid #3b3279;border-radius:10px;padding:10px 16px;margin:10px 0}
 details summary{cursor:pointer;font-weight:700;color:#fff}
 details[open] summary{margin-bottom:6px;color:#ffd75e}
-footer{border-top:2px solid #2a2163;color:#9d93c9;font-size:13px;text-align:center;padding:20px 16px 30px}
-footer a{color:#cfc4ff}
 .scroll{overflow-x:auto}
 @media (max-width:640px){body{font-size:15px}.logo{font-size:24px}nav a{padding:6px 9px;font-size:14px}h1{font-size:24px}th,td{padding:7px 6px;font-size:14px}}

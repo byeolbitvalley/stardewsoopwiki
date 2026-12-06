@@ -56,5 +56,11 @@ details[open] summary{margin-bottom:6px;color:#ffd75e}
 .kid a{color:#d0582a}
 .kidlink{margin:4px 0 10px}.kidlink a{display:inline-block;background:#ffb84d;color:#3b2414;font-weight:800;padding:6px 14px;border-radius:20px;text-decoration:none}
 @media (max-width:640px){.kid .two{grid-template-columns:1fr}.kid{font-size:18px;padding:18px 12px 26px}.kid h1{font-size:28px}.kid h2{font-size:22px}.kid .say{font-size:20px}}
+.muted{color:#b3a8e8;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.steps div{background:#1f1a48;border:2px solid #3b3279;border-radius:12px;padding:14px 16px}
+.steps b{display:block;color:#ffd75e;font-size:18px}
+.steps .n{float:right;background:#ffd75e;color:#2a2163;font-weight:900;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px}
+ul.plain{list-style:none;padding:0}ul.plain li{margin:10px 0}
 .scroll{overflow-x:auto}
 @media (max-width:640px){body{font-size:15px}.logo{font-size:24px}nav a{padding:6px 9px;font-size:14px}h1{font-size:24px}th,td{padding:7px 6px;font-size:14px}}

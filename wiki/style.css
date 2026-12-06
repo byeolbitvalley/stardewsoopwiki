@@ -63,4 +63,5 @@ details[open] summary{margin-bottom:6px;color:#ffd75e}
 .steps .n{float:right;background:#ffd75e;color:#2a2163;font-weight:900;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px}
 ul.plain{list-style:none;padding:0}ul.plain li{margin:10px 0}
 .scroll{overflow-x:auto}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin:12px 0}.tools img{width:100%;border-radius:12px;image-rendering:pixelated}.tools p{margin:2px 0;text-align:center;font-weight:700}
 @media (max-width:640px){body{font-size:15px}.logo{font-size:24px}nav a{padding:6px 9px;font-size:14px}h1{font-size:24px}th,td{padding:7px 6px;font-size:14px}}

@@ -64,5 +64,5 @@
 <div class="tools">
 <div><img class="kimg" src="img/kid/kid_hoe.png" alt="괭이"><p>괭이 → 땅 갈기</p></div><div><img class="kimg" src="img/kid/kid_water.png" alt="물뿌리개"><p>물뿌리개 → 물 주기</p></div><div><img class="kimg" src="img/kid/kid_seed.png" alt="씨앗"><p>씨앗 → 심기</p></div><div><img class="kimg" src="img/kid/kid_scythe.png" alt="낫"><p>낫 → 수확</p></div><div><img class="kimg" src="img/kid/kid_pickaxe.png" alt="곡괭이"><p>곡괭이 → 돌 깨기</p></div>
 </div>
-</section><footer>✦ 별빛골짜기 위키 · <a href="#">맨 위로 ↑</a></footer></main>
+</section><footer>✦ 별빛골짜기 위키 · <a href="../privacy/">개인정보처리방침 (Ver. 1.2, 2026년 12월 18일 시행)</a> · <a href="#">맨 위로 ↑</a></footer></main>
 <script>const q=document.querySelector('#search'), status=document.querySelector('#status');function filter(){const v=q.value.trim().toLowerCase();let n=0;document.querySelectorAll('.chapter').forEach(sec=>{const cards=[...sec.querySelectorAll('.reward')];cards.forEach(c=>{c.hidden=!!v&&!c.textContent.toLowerCase().includes(v);if(!c.hidden)n++});sec.hidden=!!v&&!sec.textContent.toLowerCase().includes(v);if(v&&!sec.hidden)sec.querySelectorAll('details').forEach(d=>{if(d.textContent.toLowerCase().includes(v))d.open=true});});status.textContent=v?'검색 결과에 맞는 항목을 표시합니다.':'';}q.addEventListener('input',filter);document.querySelector('#clear').onclick=()=>{q.value='';filter();q.focus()};</script></body></html>
